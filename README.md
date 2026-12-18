@@ -1,6 +1,8 @@
 # RedSpider33 ARG clue board
 
-**Read it here: https://kendrick90.github.io/redspider33-clue-board/**
+**Start here, without spoilers: https://kendrick90.github.io/redspider33-clue-board/**
+
+**All the clues: https://kendrick90.github.io/redspider33-clue-board/clues.html**
 
 Every clue found so far in the RedSpider33 YouTube ARG, also known as youwereexpected: hidden Morse code, ciphers, faint text and sounds, how each was decoded, and what is still unsolved. This is an unofficial fan page, not made by the creator of the videos.
 
