@@ -4,11 +4,11 @@
 
 **All the clues: https://kendrick90.github.io/redspider33-clue-board/clues.html**
 
-Every clue found so far in the RedSpider33 YouTube ARG, also known as youwereexpected: hidden Morse code, ciphers, faint text and sounds, how each was decoded, and what is still unsolved. This is an unofficial fan page, not made by the creator of the videos.
+Every clue found so far in the RedSpider33 YouTube ARG, also known as youwereexpected. Each video has its own page with its clues and how each one was solved. This is an unofficial fan page, not made by the creator of the videos.
 
-## How it was solved
+## Solve one yourself
 
-[Step-by-step methods](https://kendrick90.github.io/redspider33-clue-board/methods.html) for the decoded clues. The scripts in `tools/` reproduce them. Start with `python tools/decode.py`, which needs nothing but Python.
+[The techniques](https://kendrick90.github.io/redspider33-clue-board/methods.html) explains the methods. The scripts in `tools/` reproduce them. Start with `python tools/decode.py`, which needs nothing but Python.
 
 ## Contributions are welcome
 
